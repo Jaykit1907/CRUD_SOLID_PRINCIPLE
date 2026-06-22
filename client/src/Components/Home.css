@@ -1,0 +1,32 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.home_container {
+    background-color: violet;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+
+
+}
+
+.home_container h1 {
+    color: blue;
+    font-style: italic;
+}
+
+@media screen and (max-width:400px) {
+    .home_container {
+        padding: 5px;
+    }
+
+    .home_container h1 {
+        font-size: 20px;
+    }
+
+}

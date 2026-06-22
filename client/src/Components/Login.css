@@ -1,0 +1,77 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.form_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+
+}
+
+form h1 {
+    color: blueviolet;
+}
+
+form {
+    background-color: azure;
+    padding: 30px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid blueviolet;
+    border-radius: 5px;
+    width: auto;
+
+
+}
+
+form:hover {
+    box-sizing: 0px 0px 5px blueviolet;
+}
+
+input {
+    padding: 5px;
+    height: 30px;
+    margin: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid blueviolet;
+}
+
+button {
+    color: white;
+    background-color: blue;
+    height: 35px;
+    width: 70px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: 550;
+}
+
+.verify_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.verify {
+    background-color: rgb(94, 206, 94);
+    border: 1px solid rgb(55, 196, 55);
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px green;
+    padding: 10px;
+    width: 30vw;
+}
+
+.verify h1 {
+    color: blue;
+    font-size: 20px;
+}

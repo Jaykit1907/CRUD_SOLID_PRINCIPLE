@@ -1,0 +1,52 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.msg_container1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.msg_container {
+    background-color: rgb(35, 121, 35, 0.9);
+    width: 50%;
+    padding: 5px;
+    color: white;
+    font-size: 15px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+
+
+}
+
+.post_container {
+    margin-top: 30px;
+    margin-left: 10%;
+
+}
+
+.btn_work {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.btn_work button {
+    margin: 10px;
+}
+
+@media screen and (max-width: 600px) {
+    .msg_container {
+
+        width: 80%;
+    }
+
+}
