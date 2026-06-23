@@ -2,6 +2,7 @@
     padding: 0px;
     margin: 0px;
     box-sizing: border-box;
+
 }
 
 .msg_container1 {
@@ -36,12 +37,11 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 10px;
 
 }
 
-.btn_work button {
-    margin: 10px;
-}
+.btn_work button {}
 
 @media screen and (max-width: 600px) {
     .msg_container {

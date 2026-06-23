@@ -12,9 +12,6 @@ const Put = () => {
     const [title, setTitle] = useState("");
     const [phone, setPhone] = useState("");
     const [details, setDetails] = useState("");
-
-
-
     useEffect(() => {
         setName(localStorage.getItem('name'));
         setTitle(localStorage.getItem('title'));
@@ -24,15 +21,13 @@ const Put = () => {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-
-        // Retrieve ID from localStorage
         const id = localStorage.getItem('id');
         if (!id) {
             alert("No ID found in localStorage. Please select an item to edit.");
             return;
         }
 
-        // Prepare data for PUT request
+
         const updatedData = {
             name: name,
             title: title,
@@ -116,8 +111,7 @@ const Put = () => {
                         onChange={(e) => setDetails(e.target.value)}
                         required
                     />
-                    <div classNa
-                        me="btn_work">
+                    <div className="btn_work">
                         <button onClick={() => navigate(-1)}>Go Previous</button>
                         <button type="submit">UPDATE</button>
                     </div>
