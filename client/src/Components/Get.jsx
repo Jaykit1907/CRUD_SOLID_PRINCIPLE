@@ -54,9 +54,6 @@ const Get = () => {
                     );
                     navigate("/");
 
-
-
-
                 }
             }
             catch (err) {
